@@ -1,3 +1,3 @@
 * [Home](home)
 * Quick Starts
-  * adsfasd
+  * [Getting Started](getting-started)
